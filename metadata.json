@@ -1,0 +1,8 @@
+{
+  "name": "LipSync AI Studio",
+  "description": "Animate your photos with voice! Upload a portrait and audio to generate a realistic talking animation using Gemini's Veo technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
